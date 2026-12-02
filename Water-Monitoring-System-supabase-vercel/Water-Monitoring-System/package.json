@@ -1,0 +1,22 @@
+{
+  "name": "aquasentinel-lurambi",
+  "version": "2.0.0",
+  "private": true,
+  "description": "AquaSentinel — full-stack water safety monitoring for Lurambi Estate (ESP32 + turbidity/TDS/pH, traffic-light status, valve actuation). Express + Supabase Postgres, deployable on Vercel.",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "seed": "node server/seed.js",
+    "reseed": "node server/seed.js --force",
+    "build": "node scripts/copy-hardware.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.13.1"
+  }
+}
